@@ -53,7 +53,7 @@ I received B.E. and M.E. degrees from Beijing Institute of Technology, Beijing, 
 
 ### Conference Papers
 - [SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding]() <br>
-Yunfeng Fan, Zien Wang, Jinqiang Cui, Wenchao Xu, Jiankun Yang <br>
+**Yunfeng Fan**, Zien Wang, Jinqiang Cui, Wenchao Xu, Jiankun Yang <br>
 in Association for the Advancement of Artificial Intelligence (**AAAI '27**), 2027. **CCF-A**
 
 - [pFedDKS: Detached Knowledge Sharing for Personalized Federated Learning]() <br>
