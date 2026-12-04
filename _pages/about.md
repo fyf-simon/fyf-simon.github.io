@@ -28,6 +28,7 @@ I received B.E. and M.E. degrees from Beijing Institute of Technology, Beijing, 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 One paper accepted by AAAI 2027, thanks to all co-authors! 
 - *2026.06*: &nbsp;🎉🎉 One paper accepted by Artificial Intelligence Review, thanks to all co-authors! 
 - *2026.01*: &nbsp;🎉🎉 One paper accepted by the Web Conference 2026, thanks to all co-authors! 
 - *2025.07*: &nbsp;🎉🎉 One paper accepted by IEEE Communications Surveys and Tutorials, thanks to all co-authors! 
@@ -51,6 +52,10 @@ I received B.E. and M.E. degrees from Beijing Institute of Technology, Beijing, 
 [//]: </div>
 
 ### Conference Papers
+- [SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding]() <br>
+Yunfeng Fan, Zien Wang, Jinqiang Cui, Wenchao Xu, Jiankun Yang <br>
+in Association for the Advancement of Artificial Intelligence (**AAAI '27**), 2027. **CCF-A**
+
 - [pFedDKS: Detached Knowledge Sharing for Personalized Federated Learning]() <br>
 Haozhao Wang, Wenchao Xu, Jingzhi Wang, **Yunfeng Fan**, Xiaoquan Yi and Rui Zhang <br>
 in The Web Conference (**WWW '26**), 2026. **CCF-A**
