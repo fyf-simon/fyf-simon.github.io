@@ -28,6 +28,7 @@ I received B.E. and M.E. degrees from Beijing Institute of Technology, Beijing, 
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers accepted by ICLR 2027, thanks to all co-authors!
 - *2026.12*: &nbsp;🎉🎉 One paper accepted by AAAI 2027, thanks to all co-authors! 
 - *2026.06*: &nbsp;🎉🎉 One paper accepted by Artificial Intelligence Review, thanks to all co-authors! 
 - *2026.01*: &nbsp;🎉🎉 One paper accepted by the Web Conference 2026, thanks to all co-authors! 
@@ -52,6 +53,14 @@ I received B.E. and M.E. degrees from Beijing Institute of Technology, Beijing, 
 [//]: </div>
 
 ### Conference Papers
+- [Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation]() <br>
+RenJie Shen, Weiming Wang, **Yunfeng Fan✉**, Jiahao He, Yuhao Shen, Songning Lai, Zhengkai Zhao, Liu Rui, Haozhao Wang <br>
+in The Fifteenth International Conference on Learning Representations (**ICLR '27**), 2027. **CCF-A**
+
+- [YANAMI: A Large-Scale Multimodal Dataset and Benchmark for Multiturn Stateful Interaction]() <br>
+Shengyu Wang, Tengyue Nong, Junming Liu, Haosong Peng, Siyu Li, Ruiqi Lei, Fushuo Huo, Yuhao Pan, **Yunfeng Fan**, Ding Wang, Nan Cheng, Haozhao Wang, Wenchao Xu <br>
+in The Fifteenth International Conference on Learning Representations (**ICLR '27**), 2027. **CCF-A**
+
 - [SMVP: Multi-View Visual Token Pruning for Accelerating Vision-Language Spatial Understanding]() <br>
 **Yunfeng Fan**, Zien Wang, Jinqiang Cui, Wenchao Xu, Jiankun Yang <br>
 in Association for the Advancement of Artificial Intelligence (**AAAI '27**), 2027. **CCF-A**
